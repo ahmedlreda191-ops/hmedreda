@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <title>Ahmed Reda | مساحة للهدايا</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--gold:#d8b45a;--gold2:#f3dc91;--muted:#b9b3a4;--line:rgba(216,180,90,.23)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -10%,#34270d 0%,#111 38%,var(--bg) 75%);color:#f8f4e9;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1060px,92%);margin:auto}
+    header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:.5px;color:var(--gold2);font-size:1.08rem}.brand span{color:#fff}
+    nav{display:flex;gap:20px;color:var(--muted);font-size:.9rem}nav a:hover{color:var(--gold2)}
+    .hero{min-height:75vh;display:grid;place-items:center;text-align:center;padding:70px 0 55px}
+    .seal{width:76px;height:76px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px;color:var(--gold2);font-size:2rem;box-shadow:0 0 35px #d8b45a22}
+    .eyebrow{color:var(--gold);font-size:.85rem;letter-spacing:2px}
+    h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.2;margin:12px 0;background:linear-gradient(120deg,#fff4c8,#d8b45a 55%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:620px;color:var(--muted);margin:0 auto 28px;font-size:1.05rem}
+    .btn{display:inline-block;border:1px solid var(--gold);background:linear-gradient(135deg,#e9ca78,#a77c25);color:#171107;padding:12px 25px;border-radius:999px;font-weight:800;cursor:pointer;box-shadow:0 8px 28px #d8b45a20;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    section{padding:55px 0}.section-title{text-align:center;font-size:1.8rem;color:var(--gold2);margin:0 0 8px}.section-sub{text-align:center;color:var(--muted);margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,#191919,#101010);border:1px solid var(--line);border-radius:20px;padding:24px;text-align:center;min-height:205px}.card .emoji{font-size:2rem}.card h3{color:var(--gold2);margin:8px 0}.card p{color:var(--muted);font-size:.93rem;margin:0}
+    .surprise{background:linear-gradient(135deg,#17130a,#101010);border:1px solid var(--line);border-radius:24px;padding:35px 22px;text-align:center;max-width:760px;margin:auto}.surprise p{color:var(--muted)}
+    #note{display:none;margin:22px auto 0;padding:18px;border-radius:16px;background:#211b0e;border:1px dashed var(--gold);color:#fff0bd;max-width:560px;white-space:pre-line}
+    footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:#8f897b;font-size:.85rem}
+    @media(max-width:700px){nav{gap:12px;font-size:.8rem}.grid{grid-template-columns:1fr}.hero{min-height:68vh;padding-top:55px}header{gap:12px}.brand{font-size:.95rem}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#home">AHMED <span>REDA</span> ✦</a>
+      <nav><a href="#about">عن الموقع</a><a href="#gifts">الهدايا</a><a href="#surprise">مفاجأة</a></nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div>
+          <div class="seal">♡</div>
+          <div class="eyebrow">A LITTLE SPACE FOR BIG FEELINGS</div>
+          <h1>تفاصيل صغيرة<br>ومعاني كبيرة</h1>
+          <p>مساحة خاصة من أحمد رضا، معمولة عشان تجمع الذكريات الحلوة، والكلمات اللي تستاهل تتقال، والهدايا اللي بتفضل في القلب.</p>
+          <a class="btn" href="#gifts">اكتشف المساحة</a>
+        </div>
+      </section>
+      <section id="about">
+        <h2 class="section-title">حكاية الموقع</h2>
+        <p class="section-sub">مش كل هدية لازم تكون كبيرة... أحيانًا كلمة صادقة تكفي.</p>
+        <div class="surprise"><div style="font-size:2rem;color:var(--gold)">✧</div><p>هنا مكان للكلام الجميل، والامتنان، واللحظات اللي بنحب نفتكرها. تقدر تعدّل الرسائل وتضيف صورك وذكرياتك وقت ما تحب.</p></div>
+      </section>
+      <section id="gifts">
+        <h2 class="section-title">ركن الهدايا</h2>
+        <p class="section-sub">اختار اللفتة اللي تعبّر عنك</p>
+        <div class="grid">
+          <article class="card"><div class="emoji">💌</div><h3>رسالة من القلب</h3><p>كلمات بسيطة وصادقة توصل إحساسك من غير تكلف.</p></article>
+          <article class="card"><div class="emoji">🌹</div><h3>وردة وذكرى</h3><p>لفتة رقيقة تخلّي لحظة عادية ذكرى مميزة.</p></article>
+          <article class="card"><div class="emoji">🎁</div><h3>هدية مفاجأة</h3><p>فكرة صغيرة بتفاصيل مخصوصة للشخص اللي يستاهل.</p></article>
+        </div>
+      </section>
+      <section id="surprise">
+        <div class="surprise">
+          <div class="eyebrow">A SECRET LITTLE NOTE</div>
+          <h2 class="section-title">فيه رسالة مستنياك</h2>
+          <p>اضغط على الزر عشان تظهر المفاجأة ✨</p>
+          <button class="btn" id="reveal" type="button">افتح المفاجأة ♡</button>
+          <div id="note">وجود الأشخاص الحلوة في حياتنا نعمة، وأجمل الهدايا هي الاهتمام والصدق والذكريات الطيبة. ربنا يديم كل خير وفرحة في أيامنا. ♡</div>
+        </div>
+      </section>
+    </main>
+    <footer>صُنع بذوق خاص · Ahmed Reda © 2027</footer>
+  </div>
+  <script>
+    const button = document.getElementById('reveal');
+    const note = document.getElementById('note');
+    button.addEventListener('click', () => {
+      const opened = note.style.display === 'block';
+      note.style.display = opened ? 'none' : 'block';
+      button.textContent = opened ? 'افتح المفاجأة ♡' : 'اقفل المفاجأة';
+    });
+  </script>
+</body>
+</html>
